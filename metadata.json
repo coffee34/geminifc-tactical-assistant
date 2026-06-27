@@ -1,0 +1,6 @@
+{
+  "name": "GeminiFC",
+  "description": "足球教练赛中战术决策助手 (In-Match Soccer Coach Tactical Assistant)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
